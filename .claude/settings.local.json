@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx shadcn@latest add:*)",
+      "Bash(npx next build:*)",
+      "Bash(dir:*)",
+      "Bash(pnpm install:*)",
+      "Bash(del \"E:\\\\projects\\\\alchemy\\\\alchemy\\\\src\\\\context\\\\tickets-context.tsx\")",
+      "Bash(del \"E:\\\\projects\\\\alchemy\\\\alchemy\\\\src\\\\hooks\\\\use-tickets.ts\")",
+      "Bash(npx biome check:*)"
+    ]
+  }
+}
